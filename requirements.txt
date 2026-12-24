@@ -1,0 +1,3 @@
+# 核心離線測試模式（--mode demo）完全使用 Python 內建套件，不需安裝任何東西。
+# 若要使用真實台股歷史回測（--mode backtest）或每日模擬（--mode paper），請安裝：
+yfinance>=0.2.40

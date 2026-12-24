@@ -1,0 +1,5 @@
+{
+  "_說明": "請複製本檔並改名為 line_config.json，再填入你的憑證。line_config.json 已加入 .gitignore，切勿上傳到公開網站或傳給他人。",
+  "channel_access_token": "在此貼上 LINE Developers 的 Channel access token (long-lived)",
+  "user_id": "在此貼上你的 User ID（U 開頭共 33 碼）"
+}

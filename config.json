@@ -1,0 +1,134 @@
+{
+  "account": {
+    "initial_cash": 1000000,
+    "currency": "TWD",
+    "db_path": "data/tw_trading_ledger.db",
+    "export_dir": "reports",
+    "dashboard_dir": "public"
+  },
+  "taiwan_costs": {
+    "broker_fee_rate": 0.001425,
+    "fee_discount": 0.28,
+    "min_fee_round_lot": 20,
+    "min_fee_odd_lot": 1,
+    "tax_rate_stock": 0.003,
+    "tax_rate_etf": 0.001,
+    "tax_rate_day_trade": 0.0015,
+    "slippage_bps": 10
+  },
+  "risk_control": {
+    "max_position_ratio": 0.25,
+    "max_positions": 4,
+    "min_cash_reserve_ratio": 0.15,
+    "max_single_order_twd": 250000,
+    "max_new_buys_per_day": 2,
+    "stop_loss_pct": 0.05,
+    "trailing_stop_pct": 0.06,
+    "take_profit_pct": 0.12,
+    "daily_max_loss_pct": 0.02,
+    "max_drawdown_halt_pct": 0.08,
+    "min_expected_edge_buffer": 0.006,
+    "cooldown_days_after_stop": 3,
+    "track_t_plus_2_settlement": true
+  },
+  "ai_strategy": {
+    "mode": "quant_factor",
+    "min_buy_score": 65.0,
+    "sell_score_threshold": 38.0,
+    "top_k_candidates": 4,
+    "llm_filter": {
+      "enabled": false,
+      "provider": "openai_compatible",
+      "api_base": "https://api.openai.com/v1",
+      "api_key_env": "AI_TRADER_API_KEY",
+      "model": "gpt-4o-mini",
+      "timeout_sec": 15
+    },
+    "weights": {
+      "trend": 0.3,
+      "momentum": 0.25,
+      "volume": 0.2,
+      "risk_adjusted": 0.25
+    }
+  },
+  "target_benchmark": {
+    "rolling_window_days": 30,
+    "target_return_min_pct": 10.0,
+    "target_return_max_pct": 20.0,
+    "benchmark_symbol": "0050"
+  },
+  "universe": [
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "asset_type": "stock"
+    },
+    {
+      "symbol": "2317",
+      "name": "鴻海",
+      "asset_type": "stock"
+    },
+    {
+      "symbol": "2454",
+      "name": "聯發科",
+      "asset_type": "stock"
+    },
+    {
+      "symbol": "2308",
+      "name": "台達電",
+      "asset_type": "stock"
+    },
+    {
+      "symbol": "2382",
+      "name": "廣達",
+      "asset_type": "stock"
+    },
+    {
+      "symbol": "3231",
+      "name": "緯創",
+      "asset_type": "stock"
+    },
+    {
+      "symbol": "2881",
+      "name": "富邦金",
+      "asset_type": "stock"
+    },
+    {
+      "symbol": "2882",
+      "name": "國泰金",
+      "asset_type": "stock"
+    },
+    {
+      "symbol": "2603",
+      "name": "長榮",
+      "asset_type": "stock"
+    },
+    {
+      "symbol": "0050",
+      "name": "元大台灣50",
+      "asset_type": "etf"
+    }
+  ],
+  "calendar": {
+    "note": "週六週日自動休市；國定假日／颱風休市請依台灣證交所官方年度開休市表自行補齊 YYYY-MM-DD。",
+    "twse_holidays": []
+  },
+  "notifications": {
+    "line": {
+      "enabled": true,
+      "channel_access_token_env": "LINE_CHANNEL_ACCESS_TOKEN",
+      "user_id_env": "LINE_USER_ID",
+      "local_secret_file": "line_config.json",
+      "timeout_sec": 15,
+      "send_on_paper": true,
+      "send_on_demo": false,
+      "send_on_error": true,
+      "skip_if_already_sent": true,
+      "top_n_ai_in_message": 5,
+      "max_trades_in_message": 8,
+      "max_risk_events_in_message": 5,
+      "dashboard_url": "",
+      "dashboard_url_env": "DASHBOARD_URL"
+    }
+  }
+}

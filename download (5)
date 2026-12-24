@@ -1,0 +1,13 @@
+# 敏感金鑰與本地設定（絕對不要提交到 Git）
+line_config.json
+.env
+*.secret
+
+# 執行暫存與備份
+__pycache__/
+*.py[cod]
+*.bak_*
+logs/
+reports/
+data/tw_demo_ledger.db
+data/tw_backtest_ledger.db

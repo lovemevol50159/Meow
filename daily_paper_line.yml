@@ -1,0 +1,69 @@
+name: TW Paper Trader Daily Cloud Update
+
+on:
+  schedule:
+    # 台灣時間 (UTC+8) 週一至週五 15:17 = UTC 週一至週五 07:17
+    # 避開整點尖峰排程擁塞，並預留台股 13:30 收盤後 yfinance 日線更新時間
+    - cron: '17 7 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      force_line:
+        description: '略過同日重複推播檢查，強制重發 LINE 通知（選用）'
+        required: false
+        default: false
+        type: boolean
+      force_paper:
+        description: '即使最新交易日已結算仍強制重算（一般不需勾選）'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  run-daily-paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: Asia/Taipei
+
+    steps:
+      - name: Checkout private repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run daily paper trade and build mobile web dashboard
+        env:
+          LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+          LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
+          AI_TRADER_API_KEY: ${{ secrets.AI_TRADER_API_KEY }}
+          DASHBOARD_URL: ${{ secrets.DASHBOARD_URL }}
+        run: |
+          ARGS="--mode paper"
+          if [ "${{ github.event.inputs.force_line }}" = "true" ]; then
+            ARGS="$ARGS --force-line"
+          fi
+          if [ "${{ github.event.inputs.force_paper }}" = "true" ]; then
+            ARGS="$ARGS --force-paper"
+          fi
+          python main.py $ARGS
+
+      - name: Persist SQLite ledger and public web dashboard back to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f "data/tw_trading_ledger.db" ]; then
+            git add -f data/tw_trading_ledger.db
+          fi
+          if [ -d "public" ]; then
+            git add -f public/
+          fi
+          git diff --cached --quiet || (git commit -m "chore: update cloud ledger & mobile dashboard $(date +'%Y-%m-%d')" && git push)
