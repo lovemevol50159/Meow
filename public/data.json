@@ -1,0 +1,220 @@
+{
+  "summary": {
+    "has_data": true,
+    "mode_label": "雲端模擬盤後",
+    "updated_at_tw": "2026-12-24 17:51:31",
+    "latest_date": "2026-12-24",
+    "initial_cash": 1000000.0,
+    "cash": 537557.0,
+    "market_value": 461800.0,
+    "total_equity": 999357.0,
+    "total_pnl_twd": -643.0,
+    "cum_return_pct": -0.06,
+    "daily_pnl_twd": -643.0,
+    "daily_return_pct": -0.06,
+    "drawdown_pct": -0.06,
+    "max_drawdown_pct": 0.06,
+    "pending_buy_cash": 462443.0,
+    "pending_sell_cash": 0.0,
+    "total_fees": 183.0,
+    "total_taxes": 0.0,
+    "total_slippage": 460.0,
+    "total_friction_cost": 643.0,
+    "realized_pnl_total": 0.0,
+    "unrealized_pnl_total": -643.0,
+    "buy_count": 2,
+    "sell_count": 0,
+    "total_buy_amount": 462260.0,
+    "total_sell_amount": 0.0,
+    "win_rate_pct": 0.0,
+    "rolling_30d_pct": null,
+    "target_min_pct": 10.0,
+    "target_max_pct": 20.0,
+    "benchmark_symbol": "0050",
+    "audit_passed": true
+  },
+  "audit": {
+    "passed": true,
+    "initial_cash": 1000000.0,
+    "cash_balance": 537557.0,
+    "cash_diff": 0.0,
+    "equity_diff": 0.0,
+    "total_fees": 183.0,
+    "total_taxes": 0.0,
+    "total_slippage": 460.0
+  },
+  "positions": [
+    {
+      "symbol": "2317",
+      "name": "鴻海",
+      "asset_type": "stock",
+      "qty": 1000,
+      "total_cost": 225309.0,
+      "avg_cost": 225.31,
+      "current_price": 225.0,
+      "market_value": 225000.0,
+      "unrealized_pnl": -309.0,
+      "unrealized_pct": -0.14,
+      "weight_pct": 22.51,
+      "highest_price": 225.22,
+      "opened_date": "2026-12-24"
+    },
+    {
+      "symbol": "2382",
+      "name": "廣達",
+      "asset_type": "stock",
+      "qty": 800,
+      "total_cost": 237134.0,
+      "avg_cost": 296.42,
+      "current_price": 296.0,
+      "market_value": 236800.0,
+      "unrealized_pnl": -334.0,
+      "unrealized_pct": -0.14,
+      "weight_pct": 23.7,
+      "highest_price": 296.3,
+      "opened_date": "2026-12-24"
+    }
+  ],
+  "trades": [
+    {
+      "id": 2,
+      "trade_date": "2026-12-24",
+      "settle_date": "2026-12-28",
+      "symbol": "2382",
+      "name": "廣達",
+      "asset_type": "stock",
+      "action": "BUY",
+      "qty": 800,
+      "raw_price": 296.0,
+      "fill_price": 296.3,
+      "gross_amount": 237040.0,
+      "fee": 94,
+      "tax": 0,
+      "slippage_cost": 240.0,
+      "net_cash_flow": -237134.0,
+      "realized_pnl": 0.0,
+      "ai_score": 75.7,
+      "reason": "AI評分 75.7 | 短均多頭排列、量增價漲(1.4x)"
+    },
+    {
+      "id": 1,
+      "trade_date": "2026-12-24",
+      "settle_date": "2026-12-28",
+      "symbol": "2317",
+      "name": "鴻海",
+      "asset_type": "stock",
+      "action": "BUY",
+      "qty": 1000,
+      "raw_price": 225.0,
+      "fill_price": 225.22,
+      "gross_amount": 225220.0,
+      "fee": 89,
+      "tax": 0,
+      "slippage_cost": 220.0,
+      "net_cash_flow": -225309.0,
+      "realized_pnl": 0.0,
+      "ai_score": 76.62,
+      "reason": "AI評分 76.6 | 短均多頭排列、RSI(52)健康動能"
+    }
+  ],
+  "daily_equity": [
+    {
+      "date": "2026-12-24",
+      "cash": 537557.0,
+      "market_value": 461800.0,
+      "total_equity": 999357.0,
+      "daily_return_pct": -0.0643,
+      "cum_return_pct": -0.0643,
+      "drawdown_pct": -0.0643
+    }
+  ],
+  "ai_dates": [
+    "2026-12-24"
+  ],
+  "ai_by_date": {
+    "2026-12-24": [
+      {
+        "symbol": "2317",
+        "name": "鴻海",
+        "score": 76.62,
+        "trend_score": 77.0,
+        "momentum_score": 89.1,
+        "volume_score": 50.0,
+        "risk_adj_score": 85.0,
+        "suggested_action": "BUY",
+        "reason": "短均多頭排列、RSI(52)健康動能"
+      },
+      {
+        "symbol": "2382",
+        "name": "廣達",
+        "score": 75.7,
+        "trend_score": 77.0,
+        "momentum_score": 75.0,
+        "volume_score": 63.0,
+        "risk_adj_score": 85.0,
+        "suggested_action": "BUY",
+        "reason": "短均多頭排列、量增價漲(1.4x)"
+      },
+      {
+        "symbol": "2603",
+        "name": "長榮",
+        "score": 57.41,
+        "trend_score": 55.0,
+        "momentum_score": 46.6,
+        "volume_score": 40.0,
+        "risk_adj_score": 85.0,
+        "suggested_action": "HOLD",
+        "reason": "跌破月線"
+      },
+      {
+        "symbol": "2882",
+        "name": "國泰金",
+        "score": 47.68,
+        "trend_score": 20.0,
+        "momentum_score": 49.7,
+        "volume_score": 40.0,
+        "risk_adj_score": 85.0,
+        "suggested_action": "HOLD",
+        "reason": "跌破月線"
+      },
+      {
+        "symbol": "2881",
+        "name": "富邦金",
+        "score": 43.01,
+        "trend_score": 20.0,
+        "momentum_score": 53.0,
+        "volume_score": 50.0,
+        "risk_adj_score": 55.0,
+        "suggested_action": "HOLD",
+        "reason": "跌破月線"
+      }
+    ]
+  },
+  "risk_events": [],
+  "settlements": [
+    {
+      "trade_id": 2,
+      "settle_date": "2026-12-28",
+      "amount": 237134.0,
+      "direction": "OUT",
+      "settled": false
+    },
+    {
+      "trade_id": 1,
+      "settle_date": "2026-12-28",
+      "amount": 225309.0,
+      "direction": "OUT",
+      "settled": false
+    }
+  ],
+  "notification_logs": [
+    {
+      "ref_date": "2026-12-24",
+      "channel": "line",
+      "event_type": "daily_paper",
+      "status": "SKIPPED",
+      "error_detail": "尚未設定 LINE_CHANNEL_ACCESS_TOKEN / LINE_USER_ID。請複製 line_config.example.json 為 line_config.json 填入憑證，或設定系統環境變數／GitHub Secrets。",
+      "created_at": "2026-12-24T17:51:31+08:00"
+    }
+  ]
+}
