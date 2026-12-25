@@ -2,7 +2,7 @@
   "summary": {
     "has_data": true,
     "mode_label": "雲端模擬盤後",
-    "updated_at_tw": "2026-12-24 17:51:31",
+    "updated_at_tw": "2026-12-25 16:16:41",
     "latest_date": "2026-12-24",
     "initial_cash": 1000000.0,
     "cash": 537557.0,
@@ -208,6 +208,14 @@
     }
   ],
   "notification_logs": [
+    {
+      "ref_date": "2026-12-24",
+      "channel": "line",
+      "event_type": "daily_paper",
+      "status": "SKIPPED",
+      "error_detail": "尚未設定 LINE_CHANNEL_ACCESS_TOKEN / LINE_USER_ID。請複製 line_config.example.json 為 line_config.json 填入憑證，或設定系統環境變數／GitHub Secrets。",
+      "created_at": "2026-12-25T16:16:41+08:00"
+    },
     {
       "ref_date": "2026-12-24",
       "channel": "line",
