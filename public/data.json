@@ -2,26 +2,26 @@
   "summary": {
     "has_data": true,
     "mode_label": "雲端模擬盤後",
-    "updated_at_tw": "2026-12-25 16:16:41",
-    "latest_date": "2026-12-24",
+    "updated_at_tw": "2026-12-28 16:31:18",
+    "latest_date": "2026-12-28",
     "initial_cash": 1000000.0,
     "cash": 537557.0,
-    "market_value": 461800.0,
-    "total_equity": 999357.0,
-    "total_pnl_twd": -643.0,
-    "cum_return_pct": -0.06,
-    "daily_pnl_twd": -643.0,
-    "daily_return_pct": -0.06,
-    "drawdown_pct": -0.06,
-    "max_drawdown_pct": 0.06,
-    "pending_buy_cash": 462443.0,
+    "market_value": 459400.0,
+    "total_equity": 996957.0,
+    "total_pnl_twd": -3043.0,
+    "cum_return_pct": -0.3,
+    "daily_pnl_twd": -2400.0,
+    "daily_return_pct": -0.24,
+    "drawdown_pct": -0.3,
+    "max_drawdown_pct": 0.3,
+    "pending_buy_cash": 0.0,
     "pending_sell_cash": 0.0,
     "total_fees": 183.0,
     "total_taxes": 0.0,
     "total_slippage": 460.0,
     "total_friction_cost": 643.0,
     "realized_pnl_total": 0.0,
-    "unrealized_pnl_total": -643.0,
+    "unrealized_pnl_total": -3043.0,
     "buy_count": 2,
     "sell_count": 0,
     "total_buy_amount": 462260.0,
@@ -51,11 +51,11 @@
       "qty": 1000,
       "total_cost": 225309.0,
       "avg_cost": 225.31,
-      "current_price": 225.0,
-      "market_value": 225000.0,
-      "unrealized_pnl": -309.0,
-      "unrealized_pct": -0.14,
-      "weight_pct": 22.51,
+      "current_price": 223.0,
+      "market_value": 223000.0,
+      "unrealized_pnl": -2309.0,
+      "unrealized_pct": -1.02,
+      "weight_pct": 22.37,
       "highest_price": 225.22,
       "opened_date": "2026-12-24"
     },
@@ -66,11 +66,11 @@
       "qty": 800,
       "total_cost": 237134.0,
       "avg_cost": 296.42,
-      "current_price": 296.0,
-      "market_value": 236800.0,
-      "unrealized_pnl": -334.0,
-      "unrealized_pct": -0.14,
-      "weight_pct": 23.7,
+      "current_price": 295.5,
+      "market_value": 236400.0,
+      "unrealized_pnl": -734.0,
+      "unrealized_pct": -0.31,
+      "weight_pct": 23.71,
       "highest_price": 296.3,
       "opened_date": "2026-12-24"
     }
@@ -126,12 +126,79 @@
       "daily_return_pct": -0.0643,
       "cum_return_pct": -0.0643,
       "drawdown_pct": -0.0643
+    },
+    {
+      "date": "2026-12-28",
+      "cash": 537557.0,
+      "market_value": 459400.0,
+      "total_equity": 996957.0,
+      "daily_return_pct": -0.2402,
+      "cum_return_pct": -0.3043,
+      "drawdown_pct": -0.3043
     }
   ],
   "ai_dates": [
+    "2026-12-28",
     "2026-12-24"
   ],
   "ai_by_date": {
+    "2026-12-28": [
+      {
+        "symbol": "2317",
+        "name": "鴻海",
+        "score": 71.76,
+        "trend_score": 62.0,
+        "momentum_score": 95.6,
+        "volume_score": 40.0,
+        "risk_adj_score": 85.0,
+        "suggested_action": "BUY",
+        "reason": "站上月線、RSI(58)健康動能"
+      },
+      {
+        "symbol": "2382",
+        "name": "廣達",
+        "score": 69.35,
+        "trend_score": 77.0,
+        "momentum_score": 60.0,
+        "volume_score": 50.0,
+        "risk_adj_score": 85.0,
+        "suggested_action": "BUY",
+        "reason": "短均多頭排列、RSI(77)過熱警戒"
+      },
+      {
+        "symbol": "2603",
+        "name": "長榮",
+        "score": 59.24,
+        "trend_score": 55.0,
+        "momentum_score": 54.0,
+        "volume_score": 40.0,
+        "risk_adj_score": 85.0,
+        "suggested_action": "HOLD",
+        "reason": "跌破月線"
+      },
+      {
+        "symbol": "2330",
+        "name": "台積電",
+        "score": 49.92,
+        "trend_score": 20.0,
+        "momentum_score": 88.7,
+        "volume_score": 40.0,
+        "risk_adj_score": 55.0,
+        "suggested_action": "HOLD",
+        "reason": "跌破月線、RSI(48)健康動能"
+      },
+      {
+        "symbol": "2882",
+        "name": "國泰金",
+        "score": 47.62,
+        "trend_score": 20.0,
+        "momentum_score": 49.5,
+        "volume_score": 40.0,
+        "risk_adj_score": 85.0,
+        "suggested_action": "HOLD",
+        "reason": "跌破月線"
+      }
+    ],
     "2026-12-24": [
       {
         "symbol": "2317",
@@ -197,17 +264,25 @@
       "settle_date": "2026-12-28",
       "amount": 237134.0,
       "direction": "OUT",
-      "settled": false
+      "settled": true
     },
     {
       "trade_id": 1,
       "settle_date": "2026-12-28",
       "amount": 225309.0,
       "direction": "OUT",
-      "settled": false
+      "settled": true
     }
   ],
   "notification_logs": [
+    {
+      "ref_date": "2026-12-28",
+      "channel": "line",
+      "event_type": "daily_paper",
+      "status": "SKIPPED",
+      "error_detail": "尚未設定 LINE_CHANNEL_ACCESS_TOKEN / LINE_USER_ID。請複製 line_config.example.json 為 line_config.json 填入憑證，或設定系統環境變數／GitHub Secrets。",
+      "created_at": "2026-12-28T16:31:18+08:00"
+    },
     {
       "ref_date": "2026-12-24",
       "channel": "line",
